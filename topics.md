@@ -1391,6 +1391,7 @@
 
 ## others 
 
+- [reduxjs/redux-waypoint](https://github.com/reduxjs/redux-waypoint) - 🧭 A full-stack React framework powered by Redux
 - [leanprover/lean4](https://github.com/leanprover/lean4) - Lean 4 programming language and theorem prover
 - [googleapis/release-please](https://github.com/googleapis/release-please) - generate release PRs based on the conventionalcommits.org spec
 - [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
