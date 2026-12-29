@@ -1503,7 +1503,7 @@
 - [yuskraft/ratti](https://github.com/yuskraft/ratti) - 🌟 A highly-configurable, accessible star rating component for React applications with TypeScript support.
 - [tailark/blocks](https://github.com/tailark/blocks) - Shadcn marketing blocks
 - [pingdotgg/uploadthing](https://github.com/pingdotgg/uploadthing) - File uploads for modern web devs
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - The open-source CapCut alternative
+- [OpenCut-app/editor](https://github.com/OpenCut-app/editor) - The open-source CapCut alternative
 - [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) - SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensi
 - [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) - The official repository of Mozilla's Firefox web browser.
 - [azu/next-intl-example](https://github.com/azu/next-intl-example) - Next.js App Router + Static Exports(output: "export") + i18n(next-intl)
